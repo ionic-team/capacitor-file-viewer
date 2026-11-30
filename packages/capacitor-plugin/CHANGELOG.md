@@ -1,5 +1,19 @@
 # Changelog
 
+## [3.0.0](https://github.com/ionic-team/capacitor-file-viewer/compare/v3.0.0-beta.0...v3.0.0) (2026-11-30)
+
+
+### Bug Fixes
+
+* **android:** avoid implicit parent project property lookup deprecated in Gradle 9 ([#55](https://github.com/ionic-team/capacitor-file-viewer/issues/55)) ([238b8e2](https://github.com/ionic-team/capacitor-file-viewer/commit/238b8e28cec345fce089a4a6a3e0e700b2ee235d))
+* **android:** bump ionfileviewer-android to 2.0.0 ([#56](https://github.com/ionic-team/capacitor-file-viewer/issues/56)) ([b201508](https://github.com/ionic-team/capacitor-file-viewer/commit/b201508764d34ce1264ab1bfa76033ddfbd36beb))
+* migrate to GA ([9bbfa71](https://github.com/ionic-team/capacitor-file-viewer/commit/9bbfa71f499076ccec93789c8a0f85966c1968d6))
+
+
+### Miscellaneous Chores
+
+* release 3.0.0 ([d1a146b](https://github.com/ionic-team/capacitor-file-viewer/commit/d1a146b8a1eb64e78b33aba4463c1bbf7749f20c))
+
 ## [3.0.0-beta.0](https://github.com/ionic-team/capacitor-file-viewer/compare/v2.1.0...v3.0.0-beta.0) (2026-11-17)
 
 
