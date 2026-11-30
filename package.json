@@ -1,9 +1,9 @@
 {
-    "name": "root",
-    "private": true,
-    "dependencies": {},
-    "devDependencies": {
+  "name": "root",
+  "private": true,
+  "dependencies": {},
+  "devDependencies": {
     "@types/node": "^24.10.1",
     "typescript": "^5.9.3"
-    }
   }
+}
