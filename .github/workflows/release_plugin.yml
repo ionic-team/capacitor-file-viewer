@@ -38,5 +38,5 @@ jobs:
       - uses: ionic-team/capacitor-actions/publish-plugin-npm@v1.0.0
         with:
           working-directory: ./packages/capacitor-plugin
-          gh-token: ${{ github.token }}
+          gh-token: ${{ secrets.CAP_GH_RELEASE_TOKEN }}
           npm-tag: ${{ github.ref_name == 'next' && 'next' || 'latest' }}   
