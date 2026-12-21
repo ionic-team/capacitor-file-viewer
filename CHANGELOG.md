@@ -1,3 +1,10 @@
+## [2.0.6](https://github.com/ionic-team/capacitor-file-viewer/compare/v2.0.5...v2.0.6) (2026-12-21)
+
+
+### Bug Fixes
+
+* 2.x release ([961cb1c](https://github.com/ionic-team/capacitor-file-viewer/commit/961cb1c65c98d71c3a0654eb8d2181bd0bd01edb))
+
 ## [2.0.5](https://github.com/ionic-team/capacitor-file-viewer/compare/v2.0.4...v2.0.5) (2026-11-27)
 
 
